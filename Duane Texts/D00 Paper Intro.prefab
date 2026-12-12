@@ -104,20 +104,23 @@ MonoBehaviour:
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: -7
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
+  m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
+  m_ActiveFontFeatures: 00000000
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
+  m_EmojiFallbackSupport: 1
   m_parseCtrlCharacters: 1
   m_isOrthographic: 1
   m_isCullingEnabled: 0
@@ -456,7 +459,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[0]
+      propertyPath: 'texts.Array.data[0]'
       value: "2. <indent=5%>Here, Duane introduces the paper's fundamental hypothesis:
         \"<b>that the <i>momentum</i> of radiation is transferred to and from matter
         in quanta</b>\u201D.\r\n\nAlthough not cited, Duane's hypothesis depends
@@ -467,26 +470,26 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[1]
+      propertyPath: 'texts.Array.data[1]'
       value: "<size=100%>2. <indent=5%>\u3053\u3053\u3067\u30C7\u30E5\u30A2\u30F3\u306F\u3001\u672C\u8AD6\u6587\u306E\u6839\u5E79\u3092\u306A\u3059\u4EEE\u8AAC\u3092\u63D0\u793A\u3057\u3066\u3044\u308B\u3002\u305D\u308C\u306F\u3001\u300C\u653E\u5C04\u306E<b>\u904B\u52D5\u91CF</b>\u306F\u3001\u91CF\u5B50\uFF08\u30AF\u30AA\u30F3\u30BF\uFF09\u306E\u5F62\u3067\u7269\u8CEA\u3068\u306E\u9593\u3067\u53D7\u3051\u6E21\u3055\u308C\u308B\u300D\u3068\u3044\u3046\u3082\u306E\u3067\u3042\u308B\u3002\r\n\r\n\u660E\u793A\u7684\u306A\u5F15\u7528\u306F\u306A\u3055\u308C\u3066\u3044\u306A\u3044\u3082\u306E\u306E\u3001\u30C7\u30E5\u30A2\u30F3\u306E\u3053\u306E\u4EEE\u8AAC\u306F\u3001\u30A2\u30A4\u30F3\u30B7\u30E5\u30BF\u30A4\u30F3\u304C1916\u5E74\u306B\u5C0E\u5165\u3057\u305F\u300C\u5149\u5B50\u306F
         <b><i>p = hf/c</i></b> \u3068\u3044\u3046\u904B\u52D5\u91CF\u3092\u6301\u3064\u300D\u3068\u3044\u3046\u6982\u5FF5\u306B\u57FA\u3065\u3044\u3066\u3044\u308B\u3002\u3053\u306E\u6982\u5FF5\u306F\u30011922\u5E74\u5F8C\u534A\uFF08\u8AD6\u6587\u767A\u8868\u306E\u6570\u30F6\u6708\u524D\uFF09\u306B\u30A2\u30FC\u30B5\u30FC\u30FB\u30B3\u30F3\u30D7\u30C8\u30F3\u304C\u63D0\u5531\u3057\u305F\u3001\u96FB\u5B50\u306B\u3088\u308BX\u7DDA\u6563\u4E71\u306E\u7406\u8AD6\u306E\u57FA\u790E\u3068\u3082\u306A\u3063\u3066\u3044\u308B\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[2]
+      propertyPath: 'texts.Array.data[2]'
       value: "<size=110%>2. \u675C\u5B89\u5728\u6B64\u63D0\u51FA\u4E86\u672C\u6587\u7684\u57FA\u672C\u5047\u8A2D\uFF1A\u300C\u8F3B\u5C04\u7684\u52D5\u91CF\u4EE5\u91CF\u5B50\u5F62\u5F0F\u5728\u7269\u8CEA\u548C\u5149\u5B50\u4E4B\u9593\u50B3\u905E\u300D\u3002\r\n\r\n\u96D6\u7136\u675C\u5B89\u7684\u5047\u8A2D\u6C92\u6709\u88AB\u5F15\u7528\uFF0C\u4F46\u5B83\u4F9D\u8CF4\u65BC\u5149\u5B50\u651C\u5E36\u52D5\u91CF\u7684\u6982\u5FF5<b><i>p
         = hf/c</i></b>\uFF0C\u8A72\u6982\u5FF5\u7531\u611B\u56E0\u65AF\u5766\u65BC1916\u5E74\u63D0\u51FA\uFF0C\u4E26\u69CB\u6210\u4E86\u963F\u745F\xB7\u5EB7\u666E\u9813\u95DC\u65BC\u96FB\u5B50\u6563\u5C04X\u5C04\u7DDA\u7406\u8AD6\u7684\u57FA\u790E\uFF0C\u5EB7\u666E\u9813\u7684\u7406\u8AD6\u65BC\u5E7E\u500B\u6708\u524D\u76841922\u5E74\u672B\u63D0\u51FA\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[3]
+      propertyPath: 'texts.Array.data[3]'
       value: "<size=110%>2. <indent=5%>\u5728\u6B64\uFF0C\u675C\u5B89\uFF08Duane\uFF09\u63D0\u51FA\u4E86\u8BE5\u8BBA\u6587\u7684\u57FA\u672C\u5047\u8BBE\uFF1A\u201C\u8F90\u5C04\u7684<i>\u52A8\u91CF</i>\u662F\u4EE5\u91CF\u5B50\u5F62\u5F0F\u5728\u8F90\u5C04\u4E0E\u7269\u8D28\u4E4B\u95F4\u8FDB\u884C\u4F20\u9012\u7684\u201D\u3002\r\n\r\n\u5C3D\u7BA1\u6587\u4E2D\u672A\u660E\u786E\u5F15\u7528\uFF0C\u4F46\u675C\u5B89\u7684\u8FD9\u4E00\u5047\u8BBE\u4F9D\u8D56\u4E8E\u201C\u5149\u5B50\u643A\u5E26\u52A8\u91CF
         <b><i>p = hf/c</i></b>\u201D\u8FD9\u4E00\u6982\u5FF5\u3002\u8BE5\u6982\u5FF5\u7531\u7231\u56E0\u65AF\u5766\u4E8E1916\u5E74\u63D0\u51FA\uFF0C\u4E5F\u662F\u4E9A\u745F\xB7\u5EB7\u666E\u987F\uFF08Arthur
         Compton\uFF09\u5173\u4E8E\u7535\u5B50\u5BF9X\u5C04\u7EBF\u6563\u5C04\u7406\u8BBA\u7684\u57FA\u7840\u2014\u2014\u5EB7\u666E\u987F\u7684\u7406\u8BBA\u5219\u662F\u5728\u7A0D\u65E9\u4E4B\u524D\u76841922\u5E74\u5E74\u672B\u63D0\u51FA\u7684\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[4]
+      propertyPath: 'texts.Array.data[4]'
       value: "<size=110%>2. <indent=5%>\uC5EC\uAE30\uC11C \uB4C0\uC564(Duane)\uC740
         \uC774 \uB17C\uBB38\uC758 \uADFC\uBCF8\uC801\uC778 \uAC00\uC124\uC744 \uC81C\uC2DC\uD55C\uB2E4.
         \uADF8\uAC83\uC740 \uBC14\uB85C \"<b>\uBCF5\uC0AC\uC758 <i>\uC6B4\uB3D9\uB7C9</i>\uC774
@@ -504,7 +507,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[5]
+      propertyPath: 'texts.Array.data[5]'
       value: "2. <indent=5%>Aqui, Duane apresenta a hip\xF3tese fundamental do artigo:
         \"<b>que o <i>momento</i> da radia\xE7\xE3o \xE9 transferido para a mat\xE9ria,
         e dela recebido, em quanta</b>\".\r\n\r\nEmbora n\xE3o citada, a hip\xF3tese
@@ -515,7 +518,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1864090834908807525, guid: c7202b1dcf871d840ac7cb6d132d4622,
         type: 3}
-      propertyPath: texts.Array.data[6]
+      propertyPath: 'texts.Array.data[6]'
       value: "2. <indent=5%>Ici, Duane pr\xE9sente l\u2019hypoth\xE8se fondamentale
         de son article : \xAB <b>que l\u2019impulsion du rayonnement est transf\xE9r\xE9e
         \xE0 la mati\xE8re, et en provient, par quanta</b> \xBB.\r\n\r\nBien qu\u2019elle

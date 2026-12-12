@@ -25,8 +25,8 @@ Transform:
   m_GameObject: {fileID: 687080823467985173}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.5, y: 0.1, z: 0}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
+  m_LocalPosition: {x: -1.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 4545038778708892496}
@@ -59,7 +59,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2679215556341922870}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -67,7 +67,7 @@ Transform:
   - {fileID: 7442017049163507098}
   - {fileID: 2363973417813568409}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5130293571452216600
 GameObject:
   m_ObjectHideFlags: 0
@@ -93,8 +93,8 @@ Transform:
   m_GameObject: {fileID: 5130293571452216600}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.5, y: 0.1, z: 0}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
+  m_LocalPosition: {x: 1.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3599060552164621724}
@@ -114,7 +114,7 @@ PrefabInstance:
     - target: {fileID: 1895825874273142881, guid: 38b82d9233d0aeb4588da327261fece5,
         type: 3}
       propertyPath: m_Name
-      value: RecipTitleL
+      value: Canvas
       objectReference: {fileID: 0}
     - target: {fileID: 2829176677708426454, guid: 38b82d9233d0aeb4588da327261fece5,
         type: 3}
@@ -194,7 +194,7 @@ PrefabInstance:
     - target: {fileID: 2829176677708426454, guid: 38b82d9233d0aeb4588da327261fece5,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.62500024
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2829176677708426454, guid: 38b82d9233d0aeb4588da327261fece5,
         type: 3}
@@ -331,7 +331,7 @@ PrefabInstance:
     - target: {fileID: 3353427629506992278, guid: 83c9c46180b319d4f9103401e95281f4,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.6250001
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3353427629506992278, guid: 83c9c46180b319d4f9103401e95281f4,
         type: 3}
@@ -362,7 +362,7 @@ PrefabInstance:
     - target: {fileID: 8579113775739811189, guid: 83c9c46180b319d4f9103401e95281f4,
         type: 3}
       propertyPath: m_Name
-      value: RecipTitleR
+      value: TitleCanvas
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -395,6 +395,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7442017049163507098}
     m_Modifications:
+    - target: {fileID: 2473078983393976818, guid: 47d8678759ca1a14e9b3bd1c1a3d5edc,
+        type: 3}
+      propertyPath: 'texts.Array.data[2]'
+      value: "<size=110%>\u4E0A\u65B9\u5DE6\u53F3\u5169\u5074\u7684\u52D5\u756B\u6A21\u64EC\u662F\u76F8\u4E92\u95DC\u806F\u7684\u3002\r\n\r\n\u5DE6\u5716\u986F\u793A\u4E86\u4E00\u500B\u6676\u683C\u7DB2\u683C\uFF0C\u4E26\u758A\u52A0\u4E86\u5165\u5C04\u8207\u51FA\u5C04\u7684
+        X \u5C04\u7DDA\u65B9\u5411\u3002\r\n\r\n\u6676\u683C\u9593\u8DDD\u53EF\u5728
+        2.0 \xC5 \u81F3 4.5 \xC5\uFF08\u57C3\uFF09\u4E4B\u9593\u8ABF\u6574\uFF0C\u6B64\u7BC4\u570D\u6DB5\u84CB\u4E86\u6676\u683C\u4E2D\u5178\u578B\u7684\u539F\u5B50\u9593\u8DDD\u3002\r\n\r\n1
+        \u57C3\uFF08\xC5\uFF09\u7B49\u65BC 10\u207B\xB9\u2070 \u516C\u5C3A\u3002\r\n\r\n\u53F3\u5716\u986F\u793A\u4E86\u52D5\u91CF\u7A7A\u9593\u4E2D\u5C0D\u61C9\u7684\u5012\u6676\u683C\uFF08reciprocal
+        lattice\uFF09\uFF0C\u5176\u55AE\u4F4D\u70BA\u6538\u725B\u9813-\u79D2\uFF08yocto-newton-seconds,
+        yNs\uFF09\uFF0C\u5176\u4E2D 1 yNs \u7B49\u65BC 10\u207B\xB2\u2074 Ns\u3002\r\n\r\n\u8A72\u5012\u6676\u683C\u5716\u4E0A\u758A\u52A0\u4E86\u7C92\u5B50\u52D5\u91CF\u5411\u91CF\u3001\u9019\u4E9B\u5411\u91CF\u7684\u5DEE\u503C\uFF0C\u4EE5\u53CA\u827E\u74E6\u723E\u5FB7\u7403\uFF08Ewald
+        sphere\uFF09\u3002"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2473078983393976818, guid: 47d8678759ca1a14e9b3bd1c1a3d5edc,
+        type: 3}
+      propertyPath: 'texts.Array.data[3]'
+      value: "<size=110%>\u4E0A\u65B9\uFF08\u5DE6\u4FA7\u548C\u53F3\u4FA7\uFF09\u7684\u4E24\u4E2A\u52A8\u6001\u6A21\u62DF\u662F\u76F8\u4E92\u5173\u8054\u7684\u3002\r\n\r\n\u5DE6\u4FA7\u56FE\u5F62\u5C55\u793A\u4E86\u4E00\u4E2A\u6676\u683C\u7F51\u683C\uFF0C\u5E76\u53E0\u52A0\u4E86\u5165\u5C04\u548C\u51FA\u5C04X\u5C04\u7EBF\u7684\u65B9\u5411\u3002\r\n\r\n\u6676\u683C\u95F4\u8DDD\u53EF\u5728
+        2.0 \xC5 \u81F3 4.5 \xC5\uFF08\u57C3\uFF09\u4E4B\u95F4\u8C03\u8282\uFF0C\u8FD9\u4E00\u8303\u56F4\u6DB5\u76D6\u4E86\u6676\u683C\u4E2D\u5178\u578B\u7684\u539F\u5B50\u95F4\u8DDD\u3002\r\n\r\n1
+        \u57C3 (\xC5) \u7B49\u4E8E 10\u207B\xB9\u2070 \u7C73\u3002\r\n\r\n\u53F3\u4FA7\u56FE\u793A\u5C55\u793A\u4E86\u52A8\u91CF\u7A7A\u95F4\u4E2D\u76F8\u5E94\u7684\u5012\u6613\u6676\u683C\uFF0C\u5176\u5355\u4F4D\u4E3A\u5E7A\u725B\u987F\u79D2
+        (yNs)\uFF0C\u5176\u4E2D 1 yNs \u7B49\u4E8E 10\u207B\xB2\u2074 Ns\u3002\r\n\r\n\u8BE5\u5012\u6613\u6676\u683C\u4E0A\u53E0\u52A0\u4E86\u7C92\u5B50\u52A8\u91CF\u77E2\u91CF\u3001\u5B83\u4EEC\u7684\u77E2\u91CF\u5DEE\u4EE5\u53CA\u57C3\u74E6\u5C14\u5FB7\u7403
+        (Ewald sphere)\u3002"
+      objectReference: {fileID: 0}
     - target: {fileID: 2473078983393976818, guid: 47d8678759ca1a14e9b3bd1c1a3d5edc,
         type: 3}
       propertyPath: serializationData.Prefab
@@ -484,7 +504,7 @@ PrefabInstance:
     - target: {fileID: 5616770686623128475, guid: 47d8678759ca1a14e9b3bd1c1a3d5edc,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.625
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5616770686623128475, guid: 47d8678759ca1a14e9b3bd1c1a3d5edc,
         type: 3}
@@ -599,7 +619,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 2211217497778659619, guid: 3eb1a214cb43ecb42a95b33a800e673a,
         type: 3}
-      propertyPath: localizedTexts.Array.data[0]
+      propertyPath: 'localizedTexts.Array.data[0]'
       value: 
       objectReference: {fileID: 2996444666439530892}
     - target: {fileID: 2812612038038445108, guid: 3eb1a214cb43ecb42a95b33a800e673a,
@@ -686,7 +706,7 @@ PrefabInstance:
     - target: {fileID: 3487426317330065659, guid: 3eb1a214cb43ecb42a95b33a800e673a,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.625
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3487426317330065659, guid: 3eb1a214cb43ecb42a95b33a800e673a,
         type: 3}
@@ -900,7 +920,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 1688936989123618600, guid: 9dbf5063874df054e951d6732a70319a,
         type: 3}
-      propertyPath: linkedBehaviors.Array.data[0]
+      propertyPath: 'linkedBehaviors.Array.data[0]'
       value: 
       objectReference: {fileID: 8218786775150785877}
     - target: {fileID: 1785782266207667489, guid: 9dbf5063874df054e951d6732a70319a,
@@ -922,7 +942,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 2382850608321009563, guid: 9dbf5063874df054e951d6732a70319a,
         type: 3}
-      propertyPath: localizedTexts.Array.data[0]
+      propertyPath: 'localizedTexts.Array.data[0]'
       value: 
       objectReference: {fileID: 3338250867276423403}
     - target: {fileID: 2541381749464313018, guid: 9dbf5063874df054e951d6732a70319a,
@@ -938,7 +958,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 2541381749464313018, guid: 9dbf5063874df054e951d6732a70319a,
         type: 3}
-      propertyPath: udonClients.Array.data[0]
+      propertyPath: 'udonClients.Array.data[0]'
       value: 
       objectReference: {fileID: 8218786775150785877}
     - target: {fileID: 2669477084565573352, guid: 9dbf5063874df054e951d6732a70319a,
@@ -949,7 +969,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 2669477084565573352, guid: 9dbf5063874df054e951d6732a70319a,
         type: 3}
-      propertyPath: udonClients.Array.data[0]
+      propertyPath: 'udonClients.Array.data[0]'
       value: 
       objectReference: {fileID: 8218786775150785877}
     - target: {fileID: 2721545505749864119, guid: 9dbf5063874df054e951d6732a70319a,
@@ -1040,7 +1060,7 @@ PrefabInstance:
     - target: {fileID: 4639864951983147706, guid: 9dbf5063874df054e951d6732a70319a,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.625
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4639864951983147706, guid: 9dbf5063874df054e951d6732a70319a,
         type: 3}
@@ -1275,7 +1295,7 @@ PrefabInstance:
     - target: {fileID: 5389265646468863136, guid: 7f49f61ae956ced4998cd5a87026a7bb,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.625
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5389265646468863136, guid: 7f49f61ae956ced4998cd5a87026a7bb,
         type: 3}
@@ -1490,7 +1510,7 @@ PrefabInstance:
     - target: {fileID: 3381624791021788196, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.625
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3381624791021788196, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
@@ -1514,7 +1534,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[0]
+      propertyPath: 'texts.Array.data[0]'
       value: "Vector representations of an X-ray photon\u2019s reflection overlay
         the grid. In momentum space, the difference between the incident and reflected
         vectors defines a spherical region called the Ewald sphere, a key concept
@@ -1525,24 +1545,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[1]
+      propertyPath: 'texts.Array.data[1]'
       value: "<size=110%>X\u7DDA\u5149\u5B50\u306E\u53CD\u5C04\u3092\u8868\u3059\u30D9\u30AF\u30C8\u30EB\u304C\u3001\u683C\u5B50\u4E0A\u306B\u91CD\u306D\u5408\u308F\u3055\u308C\u308B\u3002\u904B\u52D5\u91CF\u7A7A\u9593\u306B\u304A\u3044\u3066\u3001\u5165\u5C04\u30D9\u30AF\u30C8\u30EB\u3068\u53CD\u5C04\u30D9\u30AF\u30C8\u30EB\u306E\u5DEE\u306F\u300C\u30A8\u30D0\u30EB\u30C8\u7403\u300D\u3068\u547C\u3070\u308C\u308B\u7403\u72B6\u306E\u9818\u57DF\u3092\u898F\u5B9A\u3059\u308B\u3002\u3053\u308C\u306F\u53CD\u5C04\u904E\u7A0B\u3092\u7406\u89E3\u3059\u308B\u4E0A\u3067\u91CD\u8981\u306A\u6982\u5FF5\u3067\u3042\u308B\u3002\r\n\r\n\u30A8\u30D0\u30EB\u30C8\u7403\u304C\u3001\u904B\u52D5\u91CF\u4EA4\u63DB\u306B\u95A2\u3059\u308B\u30C7\u30E5\u30A2\u30F3\u306E\u91CF\u5B50\u898F\u5247\u3092\u6E80\u305F\u3059\u70B9\u3068\u4EA4\u5DEE\u3059\u308B\u7B87\u6240\u3067\u3001\u6709\u52B9\u306A\u53CD\u5C04\u304C\u751F\u3058\u308B\u3002\u3053\u306E\u3053\u3068\u306F\u3001X\u7DDA\u3084\u96FB\u5B50\u306E\u7D50\u6676\u6563\u4E71\u3092\u30B3\u30F3\u30D4\u30E5\u30FC\u30BF\u30B7\u30DF\u30E5\u30EC\u30FC\u30B7\u30E7\u30F3\u3059\u308B\u969B\u306B\u5FC5\u8981\u3068\u306A\u308B\u53CD\u5C04\u8A08\u7B97\u306E\u56DE\u6570\u3092\u5236\u9650\u3059\u308B\u5F79\u5272\u3092\u679C\u305F\u3059\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[2]
+      propertyPath: 'texts.Array.data[2]'
       value: "<size=110%>X\u5C04\u7DDA\u5149\u5B50\u53CD\u5C04\u7684\u5411\u91CF\u8868\u793A\u758A\u52A0\u5728\u7DB2\u683C\u4E0A\u3002\u5728\u52D5\u91CF\u7A7A\u9593\u4E2D\uFF0C\u5165\u5C04\u5411\u91CF\u548C\u53CD\u5C04\u5411\u91CF\u4E4B\u5DEE\u5B9A\u7FA9\u4E86\u4E00\u500B\u7A31\u70BA\u57C3\u74E6\u723E\u5FB7\u7403\u7684\u7403\u5F62\u5340\u57DF\uFF0C\u9019\u662F\u7406\u89E3\u53CD\u5C04\u904E\u7A0B\u7684\u95DC\u9375\u6982\u5FF5\u3002\r\n\r\n\u7576\u57C3\u74E6\u723E\u5FB7\u7403\u8207\u6EFF\u8DB3\u675C\u5B89\u52D5\u91CF\u4EA4\u63DB\u91CF\u5B50\u898F\u5247\u7684\u9EDE\u76F8\u4EA4\u6642\uFF0C\u5C31\u6703\u767C\u751F\u6709\u6548\u7684\u53CD\u5C04\uFF0C\u9019\u9650\u5236\u4E86\u96FB\u8166\u6A21\u64EC\u6676\u9AD4\u5C0DX\u5C04\u7DDA\u548C\u96FB\u5B50\u6563\u5C04\u6240\u9700\u7684\u53CD\u5C04\u8A08\u7B97\u6B21\u6578\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[3]
+      propertyPath: 'texts.Array.data[3]'
       value: "<size=110%>X\u5C04\u7EBF\u5149\u5B50\u53CD\u5C04\u7684\u77E2\u91CF\u8868\u793A\u53E0\u52A0\u5728\u6676\u683C\u4E4B\u4E0A\u3002\u5728\u52A8\u91CF\u7A7A\u95F4\u4E2D\uFF0C\u5165\u5C04\u77E2\u91CF\u4E0E\u53CD\u5C04\u77E2\u91CF\u4E4B\u5DEE\u6240\u754C\u5B9A\u7684\u7403\u5F62\u533A\u57DF\u88AB\u79F0\u4E3A\u201C\u57C3\u74E6\u5C14\u5FB7\u7403\u201D\uFF08Ewald
         sphere\uFF09\uFF0C\u5B83\u662F\u7406\u89E3\u53CD\u5C04\u8FC7\u7A0B\u7684\u4E00\u4E2A\u5173\u952E\u6982\u5FF5\u3002\r\n\r\n\u5F53\u57C3\u74E6\u5C14\u5FB7\u7403\u4E0E\u6EE1\u8DB3\u52A8\u91CF\u4EA4\u6362\u7684\u201C\u675C\u5B89\u91CF\u5B50\u5B9A\u5219\u201D\uFF08Duane's
         quantum rule\uFF09\u7684\u683C\u70B9\u76F8\u4EA4\u65F6\uFF0C\u4FBF\u4F1A\u4EA7\u751F\u6709\u6548\u7684\u53CD\u5C04\u3002\u8FD9\u4E00\u673A\u5236\u9650\u5236\u4E86\u5728\u5BF9X\u5C04\u7EBF\u6216\u7535\u5B50\u7684\u6676\u4F53\u6563\u5C04\u8FDB\u884C\u8BA1\u7B97\u673A\u6A21\u62DF\u65F6\u6240\u9700\u7684\u53CD\u5C04\u8BA1\u7B97\u6B21\u6570\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[4]
+      propertyPath: 'texts.Array.data[4]'
       value: "<size=110%>X\uC120 \uAD11\uC790\uC758 \uBC18\uC0AC\uB97C \uB098\uD0C0\uB0B4\uB294
         \uBCA1\uD130\uB4E4\uC774 \uACA9\uC790 \uC704\uC5D0 \uACB9\uCCD0\uC838 \uC788\uB2E4.
         \uC6B4\uB3D9\uB7C9 \uACF5\uAC04\uC5D0\uC11C \uC785\uC0AC \uBCA1\uD130\uC640
@@ -1560,7 +1580,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[5]
+      propertyPath: 'texts.Array.data[5]'
       value: "Representa\xE7\xF5es vetoriais da reflex\xE3o de um f\xF3ton de raios
         X s\xE3o sobrepostas \xE0 rede cristalina. No espa\xE7o de momento, a diferen\xE7a
         entre os vetores incidente e refletido define uma regi\xE3o esf\xE9rica denominada
@@ -1573,7 +1593,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7276179174254423060, guid: cdf5aaae08a15c1439676cdf33d19bb8,
         type: 3}
-      propertyPath: texts.Array.data[6]
+      propertyPath: 'texts.Array.data[6]'
       value: "Des repr\xE9sentations vectorielles de la r\xE9flexion d\u2019un photon
         X se superposent \xE0 la grille. Dans l\u2019espace des impulsions, la diff\xE9rence
         entre les vecteurs incident et r\xE9fl\xE9chi d\xE9finit une r\xE9gion sph\xE9rique
@@ -1668,7 +1688,7 @@ PrefabInstance:
     - target: {fileID: 7504125186786359254, guid: 401e45f5c7080f645907f6a5d402e1a4,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.625
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7504125186786359254, guid: 401e45f5c7080f645907f6a5d402e1a4,
         type: 3}

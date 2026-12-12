@@ -28,7 +28,7 @@ RectTransform:
   m_GameObject: {fileID: 8579113775739811189}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.0033, y: 0.0033, z: 0.0033}
+  m_LocalScale: {x: 0.0025, y: 0.0025, z: 0.0025}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1686920532839677909}
@@ -238,33 +238,33 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,
         type: 3}
-      propertyPath: texts.Array.data[1]
+      propertyPath: 'texts.Array.data[1]'
       value: "<size=110%>\u904B\u52D5\u91CF\u7A7A\u9593\u306B\u304A\u3051\u308BX\u7DDA\u53CD\u5C04"
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,
         type: 3}
-      propertyPath: texts.Array.data[2]
+      propertyPath: 'texts.Array.data[2]'
       value: "<size=110%>\u52D5\u91CF\u7A7A\u9593\u4E2D\u7684X\u5C04\u7DDA\u53CD\u5C04"
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,
         type: 3}
-      propertyPath: texts.Array.data[3]
+      propertyPath: 'texts.Array.data[3]'
       value: "<size=110%>\u52A8\u91CF\u7A7A\u95F4\u4E2D\u7684X\u5C04\u7EBF\u53CD\u5C04"
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,
         type: 3}
-      propertyPath: texts.Array.data[4]
+      propertyPath: 'texts.Array.data[4]'
       value: "<size=100%>\uC6B4\uB3D9\uB7C9 \uACF5\uAC04\uC5D0\uC11C\uC758 X\uC120
         \uBC18\uC0AC"
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,
         type: 3}
-      propertyPath: texts.Array.data[5]
+      propertyPath: 'texts.Array.data[5]'
       value: "Reflex\xE3o de raios X no espa\xE7o de momentos"
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,
         type: 3}
-      propertyPath: texts.Array.data[6]
+      propertyPath: 'texts.Array.data[6]'
       value: "R\xE9flexion des rayons X dans l'espace des moments"
       objectReference: {fileID: 0}
     - target: {fileID: 7107489296413555913, guid: 620df0612a0500b4c9f2392c7ea65ace,

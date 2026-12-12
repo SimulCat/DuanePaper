@@ -106,20 +106,23 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
+  m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
+  m_ActiveFontFeatures: 00000000
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
+  m_EmojiFallbackSupport: 1
   m_parseCtrlCharacters: 1
   m_isOrthographic: 1
   m_isCullingEnabled: 0
@@ -162,12 +165,14 @@ MonoBehaviour:
   myText: {fileID: 7093995896641303413}
   languageIndex: 0
   pageNumber: -1
+  isActive: 1
+  debug: 0
   texts:
   - Introduction to Duane's Paper
-  - "\u30C7\u30E5\u30A2\u30F3\u306E\u8AD6\u6587\u306E\u7D39\u4ECB"
-  - "Duane \u8AD6\u6587\u7C21\u4ECB"
-  - "Duane \u8BBA\u6587\u7B80\u4ECB"
-  - "Duane\uC758 \uB17C\uBB38 \uC18C\uAC1C"
+  - "<size=110%>\u30C7\u30E5\u30A2\u30F3\u306E\u8AD6\u6587\u306E\u7D39\u4ECB"
+  - "<size=110%>Duane \u8AD6\u6587\u7C21\u4ECB"
+  - "<size=110%>Duane \u8BBA\u6587\u7B80\u4ECB"
+  - "<size=110%>Duane\uC758 \uB17C\uBB38 \uC18C\uAC1C"
   - "Introdu\xE7\xE3o ao artigo de Duane"
   - Introduction au document de Duane
 --- !u!114 &2542561673677474008

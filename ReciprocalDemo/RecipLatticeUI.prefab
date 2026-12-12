@@ -440,7 +440,7 @@ RectTransform:
   m_GameObject: {fileID: 4498364744302906696}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.0033, y: 0.0033, z: 0.0033}
+  m_LocalScale: {x: 0.00375, y: 0.00375, z: 0.00375}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 2922383419542605891}
@@ -1066,20 +1066,23 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
+  m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
+  m_ActiveFontFeatures: 00000000
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
+  m_EmojiFallbackSupport: 1
   m_parseCtrlCharacters: 1
   m_isOrthographic: 1
   m_isCullingEnabled: 0
@@ -1201,20 +1204,23 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
+  m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
+  m_ActiveFontFeatures: 00000000
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
+  m_EmojiFallbackSupport: 1
   m_parseCtrlCharacters: 1
   m_isOrthographic: 1
   m_isCullingEnabled: 0
@@ -1704,13 +1710,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3207491192553337786, guid: 88135cac4297c204a9d16b07c329978c,
         type: 3}
-      propertyPath: texts.Array.data[5]
+      propertyPath: 'texts.Array.data[5]'
       value: "Nota:<br><indent=5%>As dimens\xF5es est\xE3o em angstroms (\xC5)<br>1
         \xC5 = 10\u207B\xB9\u2070 m"
       objectReference: {fileID: 0}
     - target: {fileID: 3207491192553337786, guid: 88135cac4297c204a9d16b07c329978c,
         type: 3}
-      propertyPath: texts.Array.data[6]
+      propertyPath: 'texts.Array.data[6]'
       value: "Remarque :<br><indent=5%>Les dimensions sont exprim\xE9es en angstr\xF6ms
         (\xC5)<br>1 \xC5 = 10<sup>-10</sup> m"
       objectReference: {fileID: 0}
@@ -1720,6 +1726,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3207491192553337786, guid: 88135cac4297c204a9d16b07c329978c,
         type: 3}
+    - target: {fileID: 4835754701405045309, guid: 88135cac4297c204a9d16b07c329978c,
+        type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.9628895
+      objectReference: {fileID: 0}
+    - target: {fileID: 4835754701405045309, guid: 88135cac4297c204a9d16b07c329978c,
+        type: 3}
+      propertyPath: m_fontColor.r
+      value: 0.89444804
+      objectReference: {fileID: 0}
+    - target: {fileID: 4835754701405045309, guid: 88135cac4297c204a9d16b07c329978c,
+        type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4294964964
+      objectReference: {fileID: 0}
     - target: {fileID: 4864077549190329125, guid: 88135cac4297c204a9d16b07c329978c,
         type: 3}
       propertyPath: serializedProgramAsset

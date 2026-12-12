@@ -104,20 +104,23 @@ MonoBehaviour:
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: -7
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
+  m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
+  m_ActiveFontFeatures: 00000000
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
+  m_EmojiFallbackSupport: 1
   m_parseCtrlCharacters: 1
   m_isOrthographic: 1
   m_isCullingEnabled: 0
@@ -342,7 +345,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.625, y: 0.46799996, z: -0.001}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 564670149322814824}
@@ -1190,7 +1193,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2552230825151872770, guid: 8f885b0222e51c64885a550b60ade40f,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b2970412515b74c43a6754bc2c2593b6, type: 2}
     - target: {fileID: 2552230825151872770, guid: 8f885b0222e51c64885a550b60ade40f,
@@ -2070,7 +2073,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 3630141710696752048, guid: 60ae6deec52b0e44bb629cb4891bb324,
         type: 3}
-      propertyPath: linkedBehaviors.Array.data[0]
+      propertyPath: 'linkedBehaviors.Array.data[0]'
       value: 
       objectReference: {fileID: 995275335215451962}
     - target: {fileID: 4132874188666991010, guid: 60ae6deec52b0e44bb629cb4891bb324,
@@ -2103,7 +2106,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 4749213964577636456, guid: 60ae6deec52b0e44bb629cb4891bb324,
         type: 3}
-      propertyPath: linkedBehaviors.Array.data[0]
+      propertyPath: 'linkedBehaviors.Array.data[0]'
       value: 
       objectReference: {fileID: 995275335215451962}
     - target: {fileID: 5370030889799390414, guid: 60ae6deec52b0e44bb629cb4891bb324,
@@ -2169,7 +2172,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 6497798670883174492, guid: 60ae6deec52b0e44bb629cb4891bb324,
         type: 3}
-      propertyPath: linkedBehaviors.Array.data[0]
+      propertyPath: 'linkedBehaviors.Array.data[0]'
       value: 
       objectReference: {fileID: 995275335215451962}
     - target: {fileID: 7041731908933073463, guid: 60ae6deec52b0e44bb629cb4891bb324,
@@ -2344,7 +2347,7 @@ PrefabInstance:
         type: 3}
     - target: {fileID: 8426057465711199586, guid: 60ae6deec52b0e44bb629cb4891bb324,
         type: 3}
-      propertyPath: linkedBehaviors.Array.data[0]
+      propertyPath: 'linkedBehaviors.Array.data[0]'
       value: 
       objectReference: {fileID: 995275335215451962}
     m_RemovedComponents: []

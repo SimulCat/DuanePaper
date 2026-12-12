@@ -64,17 +64,22 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5700100662055580716, guid: 6ac0304d7c9b6f141941726062b787ce,
         type: 3}
+    - target: {fileID: 5700100662055580716, guid: 6ac0304d7c9b6f141941726062b787ce,
+        type: 3}
+      propertyPath: serializationData.SerializedFormat
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6945872615579960170, guid: 6ac0304d7c9b6f141941726062b787ce,
         type: 3}
       propertyPath: serializedProgramAsset
       value: 
-      objectReference: {fileID: 11400000, guid: 076c57e98f9be8848b856c8417d81998,
+      objectReference: {fileID: 11400000, guid: 8ae53f33d6530da4abfa49bcb79f4199,
         type: 2}
     - target: {fileID: 8014523910183159594, guid: 6ac0304d7c9b6f141941726062b787ce,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2100000, guid: 0c2c3f7bece93d4409bdce38f5cd5674, type: 2}
     - target: {fileID: 8014523910183159595, guid: 6ac0304d7c9b6f141941726062b787ce,
         type: 3}
       propertyPath: m_Name
@@ -170,11 +175,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4558028409335582524, guid: 7e914c4a3411a62479548dca935a0ddc,
         type: 3}
+    - target: {fileID: 4558028409335582524, guid: 7e914c4a3411a62479548dca935a0ddc,
+        type: 3}
+      propertyPath: serializationData.SerializedFormat
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8014523910183159594, guid: 7e914c4a3411a62479548dca935a0ddc,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2100000, guid: c9e4992417ad1c948aedbcf70388030d, type: 2}
     - target: {fileID: 8014523910183159595, guid: 7e914c4a3411a62479548dca935a0ddc,
         type: 3}
       propertyPath: m_Name
@@ -234,7 +244,7 @@ PrefabInstance:
         type: 3}
       propertyPath: serializedProgramAsset
       value: 
-      objectReference: {fileID: 11400000, guid: 076c57e98f9be8848b856c8417d81998,
+      objectReference: {fileID: 11400000, guid: 8ae53f33d6530da4abfa49bcb79f4199,
         type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -259,7 +269,7 @@ PrefabInstance:
         type: 3}
       propertyPath: serializedProgramAsset
       value: 
-      objectReference: {fileID: 11400000, guid: 076c57e98f9be8848b856c8417d81998,
+      objectReference: {fileID: 11400000, guid: 8ae53f33d6530da4abfa49bcb79f4199,
         type: 2}
     - target: {fileID: 5767889485971167510, guid: e4d78ca67712e2e46b61d47234e299c4,
         type: 3}
@@ -282,11 +292,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5767889485971167510, guid: e4d78ca67712e2e46b61d47234e299c4,
         type: 3}
+    - target: {fileID: 5767889485971167510, guid: e4d78ca67712e2e46b61d47234e299c4,
+        type: 3}
+      propertyPath: serializationData.SerializedFormat
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8014523910183159594, guid: e4d78ca67712e2e46b61d47234e299c4,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2100000, guid: 8cb0f7929e2b37944babe9690bafc58d, type: 2}
     - target: {fileID: 8014523910183159595, guid: e4d78ca67712e2e46b61d47234e299c4,
         type: 3}
       propertyPath: m_Name
@@ -382,17 +397,22 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 857127043569663457, guid: 5d2e6ba27388ae1448e2d8c48a743134,
         type: 3}
+    - target: {fileID: 857127043569663457, guid: 5d2e6ba27388ae1448e2d8c48a743134,
+        type: 3}
+      propertyPath: serializationData.SerializedFormat
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3215990544911182912, guid: 5d2e6ba27388ae1448e2d8c48a743134,
         type: 3}
       propertyPath: serializedProgramAsset
       value: 
-      objectReference: {fileID: 11400000, guid: 076c57e98f9be8848b856c8417d81998,
+      objectReference: {fileID: 11400000, guid: 8ae53f33d6530da4abfa49bcb79f4199,
         type: 2}
     - target: {fileID: 8014523910183159594, guid: 5d2e6ba27388ae1448e2d8c48a743134,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2100000, guid: 42c9d468fe4bffc4cb660d3899b472c9, type: 2}
     - target: {fileID: 8014523910183159595, guid: 5d2e6ba27388ae1448e2d8c48a743134,
         type: 3}
       propertyPath: m_Name

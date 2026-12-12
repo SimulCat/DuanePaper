@@ -41,6 +41,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6708979939508720913}
     m_Modifications:
+    - target: {fileID: 1534509718107374565, guid: f02a2e49eb9a41d49a51586087941ab8,
+        type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 2100000, guid: 35630e38b4e5ffb40b44ec5348b4333f, type: 2}
+    - target: {fileID: 1534509718107374565, guid: f02a2e49eb9a41d49a51586087941ab8,
+        type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6375358480139117955, guid: f02a2e49eb9a41d49a51586087941ab8,
         type: 3}
       propertyPath: m_Name

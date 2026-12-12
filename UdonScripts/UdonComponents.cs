@@ -236,11 +236,11 @@ public class UdonComponents : UdonSharpBehaviour
         if (RotationControl != null)
             RotationControl.SetValues(0, -45, 45);
         if (togAlphaX != null)
-            togAlphaX.SetState(alphaX > 0);
+            togAlphaX.State = alphaX > 0;
         if (togAlphaY != null)
-            togAlphaY.SetState(alphaY > 0);
+            togAlphaY.State = alphaY > 0;
         if (togAlphaDelta != null)
-            togAlphaDelta.SetState(alphaDelta > 0);
+            togAlphaDelta.State = alphaDelta > 0;
         CalcDelta();
     }
     void Start()

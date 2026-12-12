@@ -60,6 +60,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -107,10 +110,8 @@ MonoBehaviour:
     PrefabModifications: []
     SerializationNodes: []
   _udonSharpBackingUdonBehaviour: {fileID: 3215990544911182912}
-  mr: {fileID: 8014523910183159594}
   idleColour: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   colourLevel: 0
-  mat: {fileID: 0}
   highLightColour: {r: 0, g: 1, b: 1, a: 1}
 --- !u!114 &3215990544911182912
 MonoBehaviour:
@@ -128,6 +129,7 @@ MonoBehaviour:
   interactText: Use
   interactTextGO: {fileID: 0}
   proximity: 2
+  OutlineRenderers: []
   SynchronizePosition: 0
   AllowCollisionOwnershipTransfer: 0
   Reliable: 0

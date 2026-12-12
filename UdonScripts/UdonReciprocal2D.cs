@@ -19,6 +19,24 @@ public class UdonReciprocal2D : UdonSharpBehaviour
     [SerializeField, Range(0f, 0.1f)] private float lineThickness = 0.02f;
 
     [SerializeField] private float impulseWidth = 0.5f;
+    [SerializeField] private bool showGridLines = true;
+    [SerializeField] private SyncedTween togOverlayTween;
+
+    [SerializeField, FieldChangeCallback(nameof(OverlayState))] private bool overlayState = false;
+
+    private bool OverlayState
+    {
+        get => overlayState;
+        set
+        {
+            if (overlayState != value)
+            {
+                overlayState = value;
+            }
+        }
+    }
+
+
     [Header("Display Control")]
     [Range(0f, 1f), FieldChangeCallback(nameof(OverlayShift))]
     public float overlayShift = 0;
@@ -557,11 +575,14 @@ public class UdonReciprocal2D : UdonSharpBehaviour
         hasParticles = (gridParticles != null);
         if (hasParticles) gridTransform = gridParticles.transform;
         latticeChanged = true;
+        if (isEnabled)
+            return;
         if (togComponents != null)
             togComponents.SetState(showComponents);
         ShowComponents = showComponents;
-        if (isEnabled)
-            return;
+        if (togOverlayTween != null)
+             overlayState = togOverlayTween.State;
+        overlayShift = overlayState ? 1f : 0f;
         isEnabled = true;
         if (exitPointer != null)
             exitLocation = exitPointer.transform;

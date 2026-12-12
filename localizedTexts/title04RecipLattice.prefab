@@ -106,20 +106,23 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: -20
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_enableWordWrapping: 1
+  m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
+  m_ActiveFontFeatures: 00000000
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
+  m_EmojiFallbackSupport: 1
   m_parseCtrlCharacters: 1
   m_isOrthographic: 1
   m_isCullingEnabled: 0
@@ -162,12 +165,14 @@ MonoBehaviour:
   myText: {fileID: 7420737741289024144}
   languageIndex: 0
   pageNumber: -1
+  isActive: 1
+  debug: 0
   texts:
   - X-ray Reflection in Lattice Space
-  - "\u683C\u5B50\u7A7A\u9593\u306B\u304A\u3051\u308BX\u7DDA\u53CD\u5C04"
-  - "\u6676\u683C\u7A7A\u9593\u4E2D\u7684 X \u5C04\u7DDA\u53CD\u5C04"
-  - "\u6676\u683C\u7A7A\u95F4\u4E2D\u7684 X \u5C04\u7EBF\u53CD\u5C04"
-  - "\uACA9\uC790 \uACF5\uAC04\uC5D0\uC11C\uC758 X\uC120 \uBC18\uC0AC"
+  - "<size=110%>\u683C\u5B50\u7A7A\u9593\u306B\u304A\u3051\u308BX\u7DDA\u53CD\u5C04"
+  - "<size=110%>\u6676\u683C\u7A7A\u9593\u4E2D\u7684 X \u5C04\u7DDA\u53CD\u5C04"
+  - "<size=110%>\u6676\u683C\u7A7A\u95F4\u4E2D\u7684 X \u5C04\u7EBF\u53CD\u5C04"
+  - "<size=110%>\uACA9\uC790 \uACF5\uAC04\uC5D0\uC11C\uC758 X\uC120 \uBC18\uC0AC"
   - "Reflex\xE3o de raios X no espa\xE7o reticular"
   - "R\xE9flexion des rayons X dans l'espace du r\xE9seau"
 --- !u!114 &1857185162518920402
